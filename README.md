@@ -4,6 +4,8 @@
 
 **▶ Live demo: https://agentic-restaurant.streamlit.app/** (no API key needed; try [scenario 2](https://agentic-restaurant.streamlit.app/?scenario=2))
 
+📘 **New to multi-agent systems? Read the [Learning Guide](docs/LEARNING_GUIDE.md).**
+
 A hands-on demo of **hierarchical multi-agent AI**. A **Manager agent** takes a guest's request, makes a plan,
 **delegates** tasks to five **specialist agents**, collects their **reports**, resolves conflicts and replies to the guest.
 **Hooks** watch every step: they log, measure, block unsafe actions and ask a human for approval.

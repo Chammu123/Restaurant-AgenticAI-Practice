@@ -1,0 +1,13 @@
+{
+  "currency": "INR",
+  "dishes": [
+    {"id": "D01", "name": "Paneer Tikka", "category": "starter", "price": 320, "diet": ["vegetarian"], "allergens": ["dairy"], "ingredients": {"paneer": 1, "yogurt": 1, "spices": 1}},
+    {"id": "D02", "name": "Chicken 65", "category": "starter", "price": 360, "diet": [], "allergens": [], "ingredients": {"chicken": 1, "spices": 1}},
+    {"id": "D03", "name": "Pasta Pesto", "category": "main", "price": 420, "diet": ["vegetarian"], "allergens": ["nuts", "dairy", "gluten"], "ingredients": {"pasta": 1, "basil": 1, "pine_nuts": 1, "parmesan": 1}},
+    {"id": "D04", "name": "Vegan Arrabbiata", "category": "main", "price": 380, "diet": ["vegetarian", "vegan"], "allergens": ["gluten"], "ingredients": {"pasta": 1, "tomato": 2, "chilli": 1}},
+    {"id": "D05", "name": "Butter Chicken", "category": "main", "price": 450, "diet": [], "allergens": ["dairy", "nuts"], "ingredients": {"chicken": 1, "butter": 1, "cashew": 1, "tomato": 1}},
+    {"id": "D06", "name": "Veg Biryani", "category": "main", "price": 340, "diet": ["vegetarian", "vegan"], "allergens": [], "ingredients": {"rice": 1, "vegetables": 1, "spices": 1}},
+    {"id": "D07", "name": "Gulab Jamun", "category": "dessert", "price": 150, "diet": ["vegetarian"], "allergens": ["dairy", "gluten"], "ingredients": {"khoya": 1, "sugar": 1}},
+    {"id": "D08", "name": "Mango Sorbet", "category": "dessert", "price": 180, "diet": ["vegetarian", "vegan"], "allergens": [], "ingredients": {"mango": 1, "sugar": 1}}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "low_stock_threshold": 3,
+  "stock": {
+    "paneer": 2, "yogurt": 10, "spices": 50, "chicken": 12, "pasta": 15,
+    "basil": 6, "pine_nuts": 4, "parmesan": 5, "tomato": 30, "chilli": 20,
+    "butter": 8, "cashew": 6, "rice": 25, "vegetables": 20, "khoya": 0,
+    "sugar": 40, "mango": 5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kitchen_parallel_stations": 3,
+  "dishes": {
+    "D01": {"prep_minutes": 15, "station": "tandoor"},
+    "D02": {"prep_minutes": 12, "station": "fryer"},
+    "D03": {"prep_minutes": 18, "station": "stove"},
+    "D04": {"prep_minutes": 16, "station": "stove"},
+    "D05": {"prep_minutes": 25, "station": "stove"},
+    "D06": {"prep_minutes": 22, "station": "stove"},
+    "D07": {"prep_minutes": 5, "station": "cold"},
+    "D08": {"prep_minutes": 3, "station": "cold"}
+  }
+}

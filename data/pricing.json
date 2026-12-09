@@ -1,0 +1,6 @@
+{
+  "gst_percent": 5,
+  "service_charge_percent": 0,
+  "auto_approved_discount_percent": 10,
+  "max_discount_percent": 30
+}
